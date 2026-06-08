@@ -73,12 +73,42 @@ export default function Home(){
                 </div>
               </div> */}
             </div>
-            <div className="logos" style={{marginTop:12}}>
+            {/* <div className="logos" style={{marginTop:12}}>
               <span className="muted">Syncs with</span>
               <img className="logo" alt="GitHub" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" />
               <img className="logo1" alt="LinkedIn" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />
-              {/* <img className="logo" alt="Globe" src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Globe_icon.svg" /> */}
-            </div>
+              <img className="logo" alt="Globe" src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Globe_icon.svg" />
+            </div> */}
+            <div className="logos" style={{ marginTop: 12 }}>
+  <span className="muted">Syncs with</span>
+
+  {/* GitHub Logo with Link */}
+  <a
+    href="https://github.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <img
+      className="logo"
+      alt="GitHub"
+      src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg"
+    />
+  </a>
+
+  {/* LinkedIn Logo with Link */}
+  <a
+    href="https://linkedin.com/in/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <img
+      className="logo1"
+      alt="LinkedIn"
+      src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg"
+    />
+  </a>
+</div>
+
           </div>
         </div>
       </div>
